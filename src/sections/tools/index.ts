@@ -1,0 +1,1 @@
+export { IFDDataView } from './ifd-data-view';
